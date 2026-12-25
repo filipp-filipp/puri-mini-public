@@ -1,2 +1,18 @@
-# puri-mini-public
-Public deploy of Puri mini PWA game (tables, kitchen, bar, character sitting animations)
+# Puri mini — публичная версия для GitHub Pages
+
+Это публичная копия PWA-игры **Puri mini** (столы, стулья, анимации персонажей, кухня, бар).
+
+## Статус
+- Оригинал в приватном репо: [filipp-filipp/puri-mini](https://github.com/filipp-filipp/puri-mini)
+- Нужны улучшенные ассеты: столы с стульями + анимации «садится / сидит», а также исправленные кухня и бар (сейчас временные пиксель-арт выглядят неправильно).
+
+## Как запустить на GitHub Pages
+1. Собери игру локально (`cd play && npm install && npm run build`).
+2. Залей содержимое `dist/` в корень этого репо или настрой GitHub Actions.
+3. В Settings → Pages выбери ветку `main` и папку `/` (root).
+4. Ссылка будет: **https://filipp-filipp.github.io/puri-mini-public/**
+
+## Офлайн
+Работает через Service Worker (`play/pwa/sw.js`) + кеш ассетов. После первой загрузки игра открывается без интернета.
+
+Оригинальный проект остаётся приватным. Этот репо — только для публичной ссылки и деплоя.
