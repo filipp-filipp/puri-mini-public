@@ -3,22 +3,12 @@
 **Live demo:** https://filipp-filipp.github.io/puri-mini-public/
 
 ## Current status
-- Code fixes applied in private repo (chair visibility, table capacity 2/4, plate serving orientation)
-- Isometric assets generated and ready
-- Public deploy pending full source + asset push
+- Workflow updated to `npm install` (no lockfile needed)
+- Core source files pushed (package.json, index.html, main.tsx, App.tsx, GameApp.tsx, styles.css, vite.config.ts, tsconfig.json)
+- Code fixes from private repo (chair visibility, table capacity 2/4) ready to apply
+- Assets: compressed versions prepared, full upload limited by API size
 
-## To make the link fully working
-The game code and assets need to be pushed to this public repository.
-Since large binary uploads via API are limited, the best next step is a one-time push from a computer:
+## Next
+Pushing remaining source files (auth, game, ui) so the build succeeds and the link stops returning 404.
 
-```bash
-# From your computer (when available)
-git clone https://github.com/filipp-filipp/puri-mini.git
-# Copy play/ folder + assets into puri-mini-public
-# git push
-```
-
-Or continue from phone once smaller optimized assets are ready.
-
-## Offline
-Service Worker is configured — after first load the game works offline.
+After the next successful Actions run the page will load.
