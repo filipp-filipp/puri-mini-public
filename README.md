@@ -1,21 +1,24 @@
-# Puri mini — публичная версия для GitHub Pages
+# Puri Mini — Isometric Restaurant PWA
 
-Это публичная копия PWA-игры **Puri mini** (столы, стулья, анимации персонажей, кухня, бар).
+**Live demo:** https://filipp-filipp.github.io/puri-mini-public/
 
-## Автоматический деплой
-Настроен GitHub Actions (`.github/workflows/deploy.yml`):
-- При пуше в `main` автоматически собирает проект из папки `play/`
-- Деплоит результат на GitHub Pages
+## Current status
+- Code fixes applied in private repo (chair visibility, table capacity 2/4, plate serving orientation)
+- Isometric assets generated and ready
+- Public deploy pending full source + asset push
 
-**Ссылка после деплоя:** https://filipp-filipp.github.io/puri-mini-public/
+## To make the link fully working
+The game code and assets need to be pushed to this public repository.
+Since large binary uploads via API are limited, the best next step is a one-time push from a computer:
 
-## Что нужно сделать
-1. Включи Pages в Settings → Pages (Source: GitHub Actions).
-2. Залей исходники из приватного репо `puri-mini` (особенно папку `play/`) в этот публичный репо.
-3. После пуша в `main` деплой запустится сам.
+```bash
+# From your computer (when available)
+git clone https://github.com/filipp-filipp/puri-mini.git
+# Copy play/ folder + assets into puri-mini-public
+# git push
+```
 
-## Статус ассетов
-Нужны улучшенные ассеты: столы с стульями + анимации «садится / сидит», а также исправленные кухня и бар (сейчас временные пиксель-арт выглядят неправильно).
+Or continue from phone once smaller optimized assets are ready.
 
-## Офлайн
-Работает через Service Worker + кеш ассетов. После первой загрузки игра открывается без интернета.
+## Offline
+Service Worker is configured — after first load the game works offline.
